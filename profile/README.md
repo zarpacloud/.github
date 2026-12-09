@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://zarpa.run">zarpa.run</a> ·
+  <a href="https://zarpa.sh">zarpa.sh</a> ·
   <a href="#español">Español</a>
 </p>
 
@@ -45,7 +45,7 @@ Customer code runs in gVisor sandboxes on rootless Podman, with a separate user 
 
 ## Pricing
 
-A free plan for static sites and data, and paid plans from US$19/month with a 14-day trial. There is no charge per team member. Details at [zarpa.run](https://zarpa.run).
+A free plan for static sites and data, and paid plans from US$19/month with a 14-day trial. There is no charge per team member. Details at [zarpa.sh](https://zarpa.sh).
 
 ---
 
@@ -64,6 +64,6 @@ A free plan for static sites and data, and paid plans from US$19/month with a 14
 - **Hecho para agentes**: MCP, CLI y llaves de agente revocables, con tu aprobación en lo delicado.
 - **Migra fácil**: compatible con la API de Appwrite e importador de PocketBase.
 
-Desde **US$19/mes**, con 14 días de prueba y sin cobro por miembro del equipo. Más en [zarpa.run](https://zarpa.run).
+Desde **US$19/mes**, con 14 días de prueba y sin cobro por miembro del equipo. Más en [zarpa.sh](https://zarpa.sh).
 
 <p align="center"><sub>Hecho por <a href="https://omenius.com">Omenius</a> · Ecuador</sub></p>
